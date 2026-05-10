@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS</title>
+</head>
+<body>
+    <script>
+        //1
+        const hour = 9;
+
+        //2
+        if (hour >= 6 && hour < 12) {
+            console.log("Утро");
+        } else if (hour >= 12 && hour < 18) {
+            console.log("День");
+        } else if (hour >= 18 && hour <= 23) {
+            console.log("Вечер");
+        } else {
+            console.log("Ночь");
+        }
+
+        //3
+        const isStudent = true;
+        const status = isStudent ? "Студент" : "Не студент";
+        console.log(status);
+
+        //4
+        const age = 21;
+        const isMember = true;
+        if (age >= 18 && isMember) {
+            console.log("Полный доступ");
+        } else if (age >= 18 && !isMember) {
+            console.log("Обычный доступ");
+        } else {
+            console.log("Доступ запрещен");
+        }
+
+        //5
+        let day = prompt("Рақами рӯзро ворид кунед (1-7):");
+
+        if (day == 1) {
+            console.log("Душанбе");
+        } else if (day == 2) {
+            console.log("Сешанбе");
+        } else if (day == 3) {
+            console.log("Чоршанбе");
+        } else if (day == 4) {
+            console.log("Панҷшанбе");
+        } else if (day == 5) {
+            console.log("Ҷумъа");
+        } else if (day == 6) {
+            console.log("Шанбе");
+        } else if (day == 7) {
+            console.log("Якшанбе");
+        } else {
+            console.log("Рақами нодуруст");
+        }
+
+    </script>
+</body>
+</html>
